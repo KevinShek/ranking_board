@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+cache/
+exports/
+*.egg-info/
+.DS_Store
+*.png
+!assets/**
+ranking.txt

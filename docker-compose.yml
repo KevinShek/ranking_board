@@ -1,0 +1,15 @@
+services:
+  ranking-board:
+    build: .
+    container_name: ranking-board
+    env_file:
+      - .env
+    environment:
+      DISPLAY: ${DISPLAY}
+      QT_QPA_PLATFORM: xcb
+    volumes:
+      - /tmp/.X11-unix:/tmp/.X11-unix:rw
+      - ./cache:/app/cache
+      - ./exports:/app/exports
+      - ./ranking.txt:/app/ranking.txt:ro
+    network_mode: host
