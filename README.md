@@ -76,18 +76,18 @@ On native Windows Docker Desktop, run an X server (e.g. VcXsrv) or use WSL2 + WS
 
 <table>
   <tr>
-    <td align="center"><img src="images_readme/ranking_cover_banner.png" width="256" height="144"><br><b>Cover Banner</b></td>
-    <td align="center"><img src="images_readme/ranking_podium.png" width="256" height="144"><br><b>Podium</b></td>
-    <td align="center"><img src="images_readme/ranking_list.png" width="256" height="144"><br><b>List</b></td>
-    <td align="center"><img src="images_readme/ranking_podium_compact.png" width="256" height="144"><br><b>Podium Compact</b></td>
-    <td align="center"><img src="images_readme/ranking_spotlight.png" width="256" height="144"><br><b>Spotlight</b></td>
+    <td align="center" valign="bottom"><img src="images_readme/ranking_cover_banner.png" width="256" height="144"><br><b>Cover Banner</b></td>
+    <td align="center" valign="bottom"><img src="images_readme/ranking_podium.png" width="256" height="144"><br><b>Podium</b></td>
+    <td align="center" valign="bottom"><img src="images_readme/ranking_list.png" width="256" height="144"><br><b>List</b></td>
+    <td align="center" valign="bottom"><img src="images_readme/ranking_podium_compact.png" width="256" height="144"><br><b>Podium Compact</b></td>
+    <td align="center" valign="bottom"><img src="images_readme/ranking_spotlight.png" width="256" height="144"><br><b>Spotlight</b></td>
   </tr>
   <tr>
-    <td align="center"><img src="images_readme/ranking_grid.png"  height="320"><br><b>Grid</b></td>
-    <td align="center"><img src="images_readme/ranking_pyramid.png"  height="320"><br><b>Pyramid</b></td>
-    <td align="center"></td>
-    <td align="center"></td>
-    <td align="center"></td>
+    <td align="center" valign="bottom"><img src="images_readme/ranking_grid.png"  height="320"><br><b>Grid</b></td>
+    <td align="center" valign="bottom"><img src="images_readme/ranking_pyramid.png"  height="320"><br><b>Pyramid</b></td>
+    <td align="center" valign="bottom"></td>
+    <td align="center" valign="bottom"></td>
+    <td align="center" valign="bottom"></td>
   </tr>
 </table>
 
