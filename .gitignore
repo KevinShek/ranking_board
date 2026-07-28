@@ -9,6 +9,5 @@ cache/
 exports/
 *.egg-info/
 .DS_Store
-*.png
 !assets/**
 ranking.txt
